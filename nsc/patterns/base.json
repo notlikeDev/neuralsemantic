@@ -1,0 +1,828 @@
+[
+  {
+    "id": "implementation",
+    "original": "implementation",
+    "compressed": "impl",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "configuration",
+    "original": "configuration",
+    "compressed": "cfg",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "application",
+    "original": "application",
+    "compressed": "app",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "documentation",
+    "original": "documentation",
+    "compressed": "docs",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "development",
+    "original": "development",
+    "compressed": "dev",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "production",
+    "original": "production",
+    "compressed": "prod",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "environment",
+    "original": "environment",
+    "compressed": "env",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "repository",
+    "original": "repository",
+    "compressed": "repo",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "directory",
+    "original": "directory",
+    "compressed": "dir",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "authentication",
+    "original": "authentication",
+    "compressed": "auth",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "authorization",
+    "original": "authorization",
+    "compressed": "authz",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "administrator",
+    "original": "administrator",
+    "compressed": "admin",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "management",
+    "original": "management",
+    "compressed": "mgmt",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "operation",
+    "original": "operation",
+    "compressed": "op",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "organization",
+    "original": "organization",
+    "compressed": "org",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "information",
+    "original": "information",
+    "compressed": "info",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "temporary",
+    "original": "temporary",
+    "compressed": "tmp",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "distribution",
+    "original": "distribution",
+    "compressed": "dist",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "utilities",
+    "original": "utilities",
+    "compressed": "utils",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "resources",
+    "original": "resources",
+    "compressed": "res",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "dependencies",
+    "original": "dependencies",
+    "compressed": "deps",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "requirements",
+    "original": "requirements",
+    "compressed": "reqs",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "specifications",
+    "original": "specifications",
+    "compressed": "specs",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "reference",
+    "original": "reference",
+    "compressed": "ref",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "maximum",
+    "original": "maximum",
+    "compressed": "max",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "minimum",
+    "original": "minimum",
+    "compressed": "min",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "average",
+    "original": "average",
+    "compressed": "avg",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "current",
+    "original": "current",
+    "compressed": "curr",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "previous",
+    "original": "previous",
+    "compressed": "prev",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "message",
+    "original": "message",
+    "compressed": "msg",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "error",
+    "original": "error",
+    "compressed": "err",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "warning",
+    "original": "warning",
+    "compressed": "warn",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "source",
+    "original": "source",
+    "compressed": "src",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "destination",
+    "original": "destination",
+    "compressed": "dest",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "target",
+    "original": "target",
+    "compressed": "tgt",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "library",
+    "original": "library",
+    "compressed": "lib",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "package",
+    "original": "package",
+    "compressed": "pkg",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "module",
+    "original": "module",
+    "compressed": "mod",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "component",
+    "original": "component",
+    "compressed": "comp",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "element",
+    "original": "element",
+    "compressed": "elem",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "attribute",
+    "original": "attribute",
+    "compressed": "attr",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "property",
+    "original": "property",
+    "compressed": "prop",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "parameter",
+    "original": "parameter",
+    "compressed": "param",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "argument",
+    "original": "argument",
+    "compressed": "arg",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "variable",
+    "original": "variable",
+    "compressed": "var",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "constant",
+    "original": "constant",
+    "compressed": "const",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "function",
+    "original": "function",
+    "compressed": "fn",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "method",
+    "original": "method",
+    "compressed": "meth",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "process",
+    "original": "process",
+    "compressed": "proc",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "request",
+    "original": "request",
+    "compressed": "req",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "response",
+    "original": "response",
+    "compressed": "resp",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "result",
+    "original": "result",
+    "compressed": "res",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "return",
+    "original": "return",
+    "compressed": "ret",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "callback",
+    "original": "callback",
+    "compressed": "cb",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "handler",
+    "original": "handler",
+    "compressed": "hdlr",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "listener",
+    "original": "listener",
+    "compressed": "lstnr",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "observer",
+    "original": "observer",
+    "compressed": "obs",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "subscriber",
+    "original": "subscriber",
+    "compressed": "sub",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "publisher",
+    "original": "publisher",
+    "compressed": "pub",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "connection",
+    "original": "connection",
+    "compressed": "conn",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "session",
+    "original": "session",
+    "compressed": "sess",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "transaction",
+    "original": "transaction",
+    "compressed": "tx",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "database",
+    "original": "database",
+    "compressed": "db",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "collection",
+    "original": "collection",
+    "compressed": "coll",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "document",
+    "original": "document",
+    "compressed": "doc",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "record",
+    "original": "record",
+    "compressed": "rec",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "index",
+    "original": "index",
+    "compressed": "idx",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "identifier",
+    "original": "identifier",
+    "compressed": "id",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "unique",
+    "original": "unique",
+    "compressed": "uniq",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "duplicate",
+    "original": "duplicate",
+    "compressed": "dup",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "original",
+    "original": "original",
+    "compressed": "orig",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "copy",
+    "original": "copy",
+    "compressed": "cpy",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "backup",
+    "original": "backup",
+    "compressed": "bkp",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "archive",
+    "original": "archive",
+    "compressed": "arch",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "export",
+    "original": "export",
+    "compressed": "exp",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "import",
+    "original": "import",
+    "compressed": "imp",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "upload",
+    "original": "upload",
+    "compressed": "ul",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "download",
+    "original": "download",
+    "compressed": "dl",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "synchronize",
+    "original": "synchronize",
+    "compressed": "sync",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "asynchronous",
+    "original": "asynchronous",
+    "compressed": "async",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "promise",
+    "original": "promise",
+    "compressed": "prom",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "observable",
+    "original": "observable",
+    "compressed": "obs$",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "stream",
+    "original": "stream",
+    "compressed": "strm",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "buffer",
+    "original": "buffer",
+    "compressed": "buf",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "queue",
+    "original": "queue",
+    "compressed": "q",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "stack",
+    "original": "stack",
+    "compressed": "stk",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "array",
+    "original": "array",
+    "compressed": "arr",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "object",
+    "original": "object",
+    "compressed": "obj",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "string",
+    "original": "string",
+    "compressed": "str",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "number",
+    "original": "number",
+    "compressed": "num",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "boolean",
+    "original": "boolean",
+    "compressed": "bool",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "integer",
+    "original": "integer",
+    "compressed": "int",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "float",
+    "original": "float",
+    "compressed": "flt",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "double",
+    "original": "double",
+    "compressed": "dbl",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "character",
+    "original": "character",
+    "compressed": "char",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "byte",
+    "original": "byte",
+    "compressed": "b",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "kilobyte",
+    "original": "kilobyte",
+    "compressed": "kb",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "megabyte",
+    "original": "megabyte",
+    "compressed": "mb",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "gigabyte",
+    "original": "gigabyte",
+    "compressed": "gb",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "terabyte",
+    "original": "terabyte",
+    "compressed": "tb",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "millisecond",
+    "original": "millisecond",
+    "compressed": "ms",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "second",
+    "original": "second",
+    "compressed": "sec",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "minute",
+    "original": "minute",
+    "compressed": "min",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "hour",
+    "original": "hour",
+    "compressed": "hr",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "day",
+    "original": "day",
+    "compressed": "d",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "week",
+    "original": "week",
+    "compressed": "wk",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "month",
+    "original": "month",
+    "compressed": "mo",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "year",
+    "original": "year",
+    "compressed": "yr",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "timestamp",
+    "original": "timestamp",
+    "compressed": "ts",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "datetime",
+    "original": "datetime",
+    "compressed": "dt",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "timezone",
+    "original": "timezone",
+    "compressed": "tz",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "universal",
+    "original": "universal",
+    "compressed": "univ",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "coordinated",
+    "original": "coordinated",
+    "compressed": "coord",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "greenwich",
+    "original": "greenwich",
+    "compressed": "gmt",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "eastern",
+    "original": "eastern",
+    "compressed": "est",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "pacific",
+    "original": "pacific",
+    "compressed": "pst",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "central",
+    "original": "central",
+    "compressed": "cst",
+    "priority": 10,
+    "category": "base"
+  },
+  {
+    "id": "mountain",
+    "original": "mountain",
+    "compressed": "mst",
+    "priority": 10,
+    "category": "base"
+  }
+]

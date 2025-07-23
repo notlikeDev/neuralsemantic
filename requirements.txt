@@ -1,0 +1,5 @@
+# MCPLoop Requirements
+# Python 3.8+
+
+# No external dependencies required!
+# Uses only Python standard library

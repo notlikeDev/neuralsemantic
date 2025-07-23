@@ -1,0 +1,26 @@
+{
+  "app_name": "MCPLoop",
+  "version": "2.0.0",
+  "compression": {
+    "use_cache": true,
+    "cache_max_size_mb": 50,
+    "preserve_formatting": true
+  },
+  "logging": {
+    "level": "INFO",
+    "format": "json",
+    "max_file_size_mb": 10,
+    "rotation_count": 5
+  },
+  "session": {
+    "auto_commit": false,
+    "commit_message_template": "mcploop: Update compressed context",
+    "context_retention_days": 30
+  },
+  "paths": {
+    "cache_dir": "cache",
+    "logs_dir": "logs",
+    "output_dir": "output",
+    "docs_dir": "docs"
+  }
+}

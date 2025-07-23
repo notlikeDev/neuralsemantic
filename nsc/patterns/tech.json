@@ -1,0 +1,2557 @@
+[
+  {
+    "id": "javascript",
+    "original": "javascript",
+    "compressed": "js",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "typescript",
+    "original": "typescript",
+    "compressed": "ts",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "python",
+    "original": "python",
+    "compressed": "py",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "java",
+    "original": "java",
+    "compressed": "jv",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "csharp",
+    "original": "csharp",
+    "compressed": "cs",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "cplusplus",
+    "original": "cplusplus",
+    "compressed": "cpp",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "golang",
+    "original": "golang",
+    "compressed": "go",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "ruby",
+    "original": "ruby",
+    "compressed": "rb",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "swift",
+    "original": "swift",
+    "compressed": "swt",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "kotlin",
+    "original": "kotlin",
+    "compressed": "kt",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "rust",
+    "original": "rust",
+    "compressed": "rs",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "database",
+    "original": "database",
+    "compressed": "db",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "postgresql",
+    "original": "postgresql",
+    "compressed": "pgsql",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "mysql",
+    "original": "mysql",
+    "compressed": "mysql",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "mongodb",
+    "original": "mongodb",
+    "compressed": "mongo",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "redis",
+    "original": "redis",
+    "compressed": "rds",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "elasticsearch",
+    "original": "elasticsearch",
+    "compressed": "es",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "kubernetes",
+    "original": "kubernetes",
+    "compressed": "k8s",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "docker",
+    "original": "docker",
+    "compressed": "dkr",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "container",
+    "original": "container",
+    "compressed": "cntr",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "microservice",
+    "original": "microservice",
+    "compressed": "msvc",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "serverless",
+    "original": "serverless",
+    "compressed": "sls",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "lambda",
+    "original": "lambda",
+    "compressed": "lmbd",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "function",
+    "original": "function",
+    "compressed": "fn",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "cloudformation",
+    "original": "cloudformation",
+    "compressed": "cfn",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "terraform",
+    "original": "terraform",
+    "compressed": "tf",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "ansible",
+    "original": "ansible",
+    "compressed": "ansi",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "jenkins",
+    "original": "jenkins",
+    "compressed": "jnks",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "github",
+    "original": "github",
+    "compressed": "gh",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "gitlab",
+    "original": "gitlab",
+    "compressed": "gl",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "bitbucket",
+    "original": "bitbucket",
+    "compressed": "bb",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "continuous",
+    "original": "continuous",
+    "compressed": "cont",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "integration",
+    "original": "integration",
+    "compressed": "intg",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "delivery",
+    "original": "delivery",
+    "compressed": "dlvr",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "deployment",
+    "original": "deployment",
+    "compressed": "depl",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "pipeline",
+    "original": "pipeline",
+    "compressed": "pipe",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "workflow",
+    "original": "workflow",
+    "compressed": "wf",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "automation",
+    "original": "automation",
+    "compressed": "auto",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "orchestration",
+    "original": "orchestration",
+    "compressed": "orch",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "monitoring",
+    "original": "monitoring",
+    "compressed": "mon",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "logging",
+    "original": "logging",
+    "compressed": "log",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "metrics",
+    "original": "metrics",
+    "compressed": "metr",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "analytics",
+    "original": "analytics",
+    "compressed": "anlt",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "dashboard",
+    "original": "dashboard",
+    "compressed": "dash",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "visualization",
+    "original": "visualization",
+    "compressed": "viz",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "grafana",
+    "original": "grafana",
+    "compressed": "graf",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "prometheus",
+    "original": "prometheus",
+    "compressed": "prom",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "datadog",
+    "original": "datadog",
+    "compressed": "ddog",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "newrelic",
+    "original": "newrelic",
+    "compressed": "nrel",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "splunk",
+    "original": "splunk",
+    "compressed": "splk",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "elastic",
+    "original": "elastic",
+    "compressed": "elst",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "logstash",
+    "original": "logstash",
+    "compressed": "lgst",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "kibana",
+    "original": "kibana",
+    "compressed": "kiba",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "apache",
+    "original": "apache",
+    "compressed": "apch",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "nginx",
+    "original": "nginx",
+    "compressed": "ngx",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "haproxy",
+    "original": "haproxy",
+    "compressed": "hap",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "loadbalancer",
+    "original": "loadbalancer",
+    "compressed": "lb",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "reverse",
+    "original": "reverse",
+    "compressed": "rev",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "proxy",
+    "original": "proxy",
+    "compressed": "prx",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "gateway",
+    "original": "gateway",
+    "compressed": "gw",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "firewall",
+    "original": "firewall",
+    "compressed": "fw",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "security",
+    "original": "security",
+    "compressed": "sec",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "encryption",
+    "original": "encryption",
+    "compressed": "enc",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "certificate",
+    "original": "certificate",
+    "compressed": "cert",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "protocol",
+    "original": "protocol",
+    "compressed": "proto",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "https",
+    "original": "https",
+    "compressed": "https",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "http",
+    "original": "http",
+    "compressed": "http",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "websocket",
+    "original": "websocket",
+    "compressed": "ws",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "restful",
+    "original": "restful",
+    "compressed": "rest",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "graphql",
+    "original": "graphql",
+    "compressed": "gql",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "grpc",
+    "original": "grpc",
+    "compressed": "grpc",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "soap",
+    "original": "soap",
+    "compressed": "soap",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "webhook",
+    "original": "webhook",
+    "compressed": "whk",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "endpoint",
+    "original": "endpoint",
+    "compressed": "endp",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "resource",
+    "original": "resource",
+    "compressed": "res",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "schema",
+    "original": "schema",
+    "compressed": "schm",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "model",
+    "original": "model",
+    "compressed": "mdl",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "controller",
+    "original": "controller",
+    "compressed": "ctrl",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "view",
+    "original": "view",
+    "compressed": "vw",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "template",
+    "original": "template",
+    "compressed": "tmpl",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "middleware",
+    "original": "middleware",
+    "compressed": "mw",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "plugin",
+    "original": "plugin",
+    "compressed": "plg",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "extension",
+    "original": "extension",
+    "compressed": "ext",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "addon",
+    "original": "addon",
+    "compressed": "adn",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "framework",
+    "original": "framework",
+    "compressed": "frmwk",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "react",
+    "original": "react",
+    "compressed": "rct",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "angular",
+    "original": "angular",
+    "compressed": "ang",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "vue",
+    "original": "vue",
+    "compressed": "vue",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "svelte",
+    "original": "svelte",
+    "compressed": "svlt",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "jquery",
+    "original": "jquery",
+    "compressed": "jq",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "bootstrap",
+    "original": "bootstrap",
+    "compressed": "bs",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "tailwind",
+    "original": "tailwind",
+    "compressed": "tw",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "material",
+    "original": "material",
+    "compressed": "mat",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "design",
+    "original": "design",
+    "compressed": "dsgn",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "interface",
+    "original": "interface",
+    "compressed": "intf",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "frontend",
+    "original": "frontend",
+    "compressed": "fe",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "backend",
+    "original": "backend",
+    "compressed": "be",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "fullstack",
+    "original": "fullstack",
+    "compressed": "fs",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "mobile",
+    "original": "mobile",
+    "compressed": "mob",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "desktop",
+    "original": "desktop",
+    "compressed": "dsk",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "android",
+    "original": "android",
+    "compressed": "andr",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "ios",
+    "original": "ios",
+    "compressed": "ios",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "windows",
+    "original": "windows",
+    "compressed": "win",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "linux",
+    "original": "linux",
+    "compressed": "lnx",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "macos",
+    "original": "macos",
+    "compressed": "mac",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "ubuntu",
+    "original": "ubuntu",
+    "compressed": "ubu",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "debian",
+    "original": "debian",
+    "compressed": "deb",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "centos",
+    "original": "centos",
+    "compressed": "cos",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "fedora",
+    "original": "fedora",
+    "compressed": "fed",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "alpine",
+    "original": "alpine",
+    "compressed": "alp",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "virtual",
+    "original": "virtual",
+    "compressed": "virt",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "machine",
+    "original": "machine",
+    "compressed": "mach",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "instance",
+    "original": "instance",
+    "compressed": "inst",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "compute",
+    "original": "compute",
+    "compressed": "comp",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "storage",
+    "original": "storage",
+    "compressed": "stor",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "network",
+    "original": "network",
+    "compressed": "net",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "subnet",
+    "original": "subnet",
+    "compressed": "snet",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "vpc",
+    "original": "vpc",
+    "compressed": "vpc",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "region",
+    "original": "region",
+    "compressed": "rgn",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "zone",
+    "original": "zone",
+    "compressed": "zn",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "availability",
+    "original": "availability",
+    "compressed": "avail",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "scalability",
+    "original": "scalability",
+    "compressed": "scal",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "reliability",
+    "original": "reliability",
+    "compressed": "rel",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "performance",
+    "original": "performance",
+    "compressed": "perf",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "optimization",
+    "original": "optimization",
+    "compressed": "opt",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "compression",
+    "original": "compression",
+    "compressed": "cmp",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "decompression",
+    "original": "decompression",
+    "compressed": "dcmp",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "encoding",
+    "original": "encoding",
+    "compressed": "enc",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "decoding",
+    "original": "decoding",
+    "compressed": "dec",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "serialization",
+    "original": "serialization",
+    "compressed": "ser",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "deserialization",
+    "original": "deserialization",
+    "compressed": "deser",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "json",
+    "original": "json",
+    "compressed": "json",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "xml",
+    "original": "xml",
+    "compressed": "xml",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "yaml",
+    "original": "yaml",
+    "compressed": "yml",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "toml",
+    "original": "toml",
+    "compressed": "toml",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "csv",
+    "original": "csv",
+    "compressed": "csv",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "markdown",
+    "original": "markdown",
+    "compressed": "md",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "html",
+    "original": "html",
+    "compressed": "html",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "css",
+    "original": "css",
+    "compressed": "css",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "sass",
+    "original": "sass",
+    "compressed": "sass",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "less",
+    "original": "less",
+    "compressed": "less",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "webpack",
+    "original": "webpack",
+    "compressed": "wpk",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "babel",
+    "original": "babel",
+    "compressed": "bbl",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "eslint",
+    "original": "eslint",
+    "compressed": "eslnt",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "prettier",
+    "original": "prettier",
+    "compressed": "prtr",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "jest",
+    "original": "jest",
+    "compressed": "jest",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "mocha",
+    "original": "mocha",
+    "compressed": "mcha",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "chai",
+    "original": "chai",
+    "compressed": "chai",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "jasmine",
+    "original": "jasmine",
+    "compressed": "jsmn",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "cypress",
+    "original": "cypress",
+    "compressed": "cyp",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "selenium",
+    "original": "selenium",
+    "compressed": "sel",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "puppeteer",
+    "original": "puppeteer",
+    "compressed": "pptr",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "playwright",
+    "original": "playwright",
+    "compressed": "plw",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "testing",
+    "original": "testing",
+    "compressed": "test",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "unittest",
+    "original": "unittest",
+    "compressed": "ut",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "integration",
+    "original": "integration",
+    "compressed": "intg",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "endtoend",
+    "original": "endtoend",
+    "compressed": "e2e",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "acceptance",
+    "original": "acceptance",
+    "compressed": "acpt",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "regression",
+    "original": "regression",
+    "compressed": "regr",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "coverage",
+    "original": "coverage",
+    "compressed": "cov",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "benchmark",
+    "original": "benchmark",
+    "compressed": "bench",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "profiling",
+    "original": "profiling",
+    "compressed": "prof",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "debugging",
+    "original": "debugging",
+    "compressed": "dbg",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "breakpoint",
+    "original": "breakpoint",
+    "compressed": "brkpt",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "stacktrace",
+    "original": "stacktrace",
+    "compressed": "stk",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "exception",
+    "original": "exception",
+    "compressed": "exc",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "traceback",
+    "original": "traceback",
+    "compressed": "tb",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "runtime",
+    "original": "runtime",
+    "compressed": "rt",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "compile",
+    "original": "compile",
+    "compressed": "cpl",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "build",
+    "original": "build",
+    "compressed": "bld",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "release",
+    "original": "release",
+    "compressed": "rel",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "version",
+    "original": "version",
+    "compressed": "ver",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "patch",
+    "original": "patch",
+    "compressed": "ptch",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "major",
+    "original": "major",
+    "compressed": "maj",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "minor",
+    "original": "minor",
+    "compressed": "min",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "hotfix",
+    "original": "hotfix",
+    "compressed": "hf",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "bugfix",
+    "original": "bugfix",
+    "compressed": "bf",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "feature",
+    "original": "feature",
+    "compressed": "feat",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "enhancement",
+    "original": "enhancement",
+    "compressed": "enh",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "improvement",
+    "original": "improvement",
+    "compressed": "impr",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "refactor",
+    "original": "refactor",
+    "compressed": "rfct",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "deprecate",
+    "original": "deprecate",
+    "compressed": "depr",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "obsolete",
+    "original": "obsolete",
+    "compressed": "obsl",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "legacy",
+    "original": "legacy",
+    "compressed": "lgcy",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "migration",
+    "original": "migration",
+    "compressed": "migr",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "upgrade",
+    "original": "upgrade",
+    "compressed": "upgr",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "downgrade",
+    "original": "downgrade",
+    "compressed": "dngr",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "rollback",
+    "original": "rollback",
+    "compressed": "rlbk",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "revert",
+    "original": "revert",
+    "compressed": "rvt",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "commit",
+    "original": "commit",
+    "compressed": "cmt",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "branch",
+    "original": "branch",
+    "compressed": "br",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "merge",
+    "original": "merge",
+    "compressed": "mrg",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "rebase",
+    "original": "rebase",
+    "compressed": "rb",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "cherry-pick",
+    "original": "cherry-pick",
+    "compressed": "cp",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "stash",
+    "original": "stash",
+    "compressed": "stsh",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "fetch",
+    "original": "fetch",
+    "compressed": "ftch",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "pull",
+    "original": "pull",
+    "compressed": "pull",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "push",
+    "original": "push",
+    "compressed": "push",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "clone",
+    "original": "clone",
+    "compressed": "cln",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "fork",
+    "original": "fork",
+    "compressed": "frk",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "pullrequest",
+    "original": "pullrequest",
+    "compressed": "pr",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "mergerequest",
+    "original": "mergerequest",
+    "compressed": "mr",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "issue",
+    "original": "issue",
+    "compressed": "iss",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "ticket",
+    "original": "ticket",
+    "compressed": "tkt",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "milestone",
+    "original": "milestone",
+    "compressed": "ms",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "roadmap",
+    "original": "roadmap",
+    "compressed": "rdmp",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "backlog",
+    "original": "backlog",
+    "compressed": "bklg",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "sprint",
+    "original": "sprint",
+    "compressed": "sprt",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "iteration",
+    "original": "iteration",
+    "compressed": "iter",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "agile",
+    "original": "agile",
+    "compressed": "agl",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "scrum",
+    "original": "scrum",
+    "compressed": "scrm",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "kanban",
+    "original": "kanban",
+    "compressed": "knbn",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "waterfall",
+    "original": "waterfall",
+    "compressed": "wf",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "devops",
+    "original": "devops",
+    "compressed": "dops",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "sysadmin",
+    "original": "sysadmin",
+    "compressed": "sadm",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "infrastructure",
+    "original": "infrastructure",
+    "compressed": "infra",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "platform",
+    "original": "platform",
+    "compressed": "plat",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "service",
+    "original": "service",
+    "compressed": "svc",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "microservices",
+    "original": "microservices",
+    "compressed": "μsvc",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "monolith",
+    "original": "monolith",
+    "compressed": "mono",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "architecture",
+    "original": "architecture",
+    "compressed": "arch",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "pattern",
+    "original": "pattern",
+    "compressed": "ptrn",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "singleton",
+    "original": "singleton",
+    "compressed": "sngtn",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "factory",
+    "original": "factory",
+    "compressed": "fctry",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "observer",
+    "original": "observer",
+    "compressed": "obs",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "decorator",
+    "original": "decorator",
+    "compressed": "decr",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "adapter",
+    "original": "adapter",
+    "compressed": "adpt",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "facade",
+    "original": "facade",
+    "compressed": "fcd",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "proxy",
+    "original": "proxy",
+    "compressed": "prxy",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "strategy",
+    "original": "strategy",
+    "compressed": "strat",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "command",
+    "original": "command",
+    "compressed": "cmd",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "iterator",
+    "original": "iterator",
+    "compressed": "iter",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "mediator",
+    "original": "mediator",
+    "compressed": "medt",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "memento",
+    "original": "memento",
+    "compressed": "mmto",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "visitor",
+    "original": "visitor",
+    "compressed": "vstr",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "template",
+    "original": "template",
+    "compressed": "tmpl",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "algorithm",
+    "original": "algorithm",
+    "compressed": "algo",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "datastructure",
+    "original": "datastructure",
+    "compressed": "ds",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "linkedlist",
+    "original": "linkedlist",
+    "compressed": "ll",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "tree",
+    "original": "tree",
+    "compressed": "tr",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "graph",
+    "original": "graph",
+    "compressed": "grph",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "hashtable",
+    "original": "hashtable",
+    "compressed": "ht",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "heap",
+    "original": "heap",
+    "compressed": "hp",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "sorting",
+    "original": "sorting",
+    "compressed": "sort",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "searching",
+    "original": "searching",
+    "compressed": "srch",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "recursion",
+    "original": "recursion",
+    "compressed": "recr",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "dynamic",
+    "original": "dynamic",
+    "compressed": "dyn",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "programming",
+    "original": "programming",
+    "compressed": "prog",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "artificial",
+    "original": "artificial",
+    "compressed": "art",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "intelligence",
+    "original": "intelligence",
+    "compressed": "intel",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "machine",
+    "original": "machine",
+    "compressed": "mach",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "learning",
+    "original": "learning",
+    "compressed": "lrn",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "deeplearning",
+    "original": "deeplearning",
+    "compressed": "dl",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "neuralnetwork",
+    "original": "neuralnetwork",
+    "compressed": "nn",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "tensorflow",
+    "original": "tensorflow",
+    "compressed": "tf",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "pytorch",
+    "original": "pytorch",
+    "compressed": "pt",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "scikit",
+    "original": "scikit",
+    "compressed": "sk",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "pandas",
+    "original": "pandas",
+    "compressed": "pd",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "numpy",
+    "original": "numpy",
+    "compressed": "np",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "matplotlib",
+    "original": "matplotlib",
+    "compressed": "mpl",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "jupyter",
+    "original": "jupyter",
+    "compressed": "jptr",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "notebook",
+    "original": "notebook",
+    "compressed": "nb",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "colab",
+    "original": "colab",
+    "compressed": "colab",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "kaggle",
+    "original": "kaggle",
+    "compressed": "kgl",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "dataset",
+    "original": "dataset",
+    "compressed": "dset",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "training",
+    "original": "training",
+    "compressed": "trn",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "validation",
+    "original": "validation",
+    "compressed": "val",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "prediction",
+    "original": "prediction",
+    "compressed": "pred",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "classification",
+    "original": "classification",
+    "compressed": "clf",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "regression",
+    "original": "regression",
+    "compressed": "reg",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "clustering",
+    "original": "clustering",
+    "compressed": "clust",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "supervised",
+    "original": "supervised",
+    "compressed": "supv",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "unsupervised",
+    "original": "unsupervised",
+    "compressed": "unsup",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "reinforcement",
+    "original": "reinforcement",
+    "compressed": "rl",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "transfer",
+    "original": "transfer",
+    "compressed": "xfer",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "blockchain",
+    "original": "blockchain",
+    "compressed": "bc",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "cryptocurrency",
+    "original": "cryptocurrency",
+    "compressed": "crypto",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "bitcoin",
+    "original": "bitcoin",
+    "compressed": "btc",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "ethereum",
+    "original": "ethereum",
+    "compressed": "eth",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "smartcontract",
+    "original": "smartcontract",
+    "compressed": "sc",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "decentralized",
+    "original": "decentralized",
+    "compressed": "decentr",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "distributed",
+    "original": "distributed",
+    "compressed": "distr",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "consensus",
+    "original": "consensus",
+    "compressed": "cons",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "mining",
+    "original": "mining",
+    "compressed": "mine",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "wallet",
+    "original": "wallet",
+    "compressed": "wlt",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "token",
+    "original": "token",
+    "compressed": "tkn",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "nft",
+    "original": "nft",
+    "compressed": "nft",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "defi",
+    "original": "defi",
+    "compressed": "defi",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "web3",
+    "original": "web3",
+    "compressed": "w3",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "metaverse",
+    "original": "metaverse",
+    "compressed": "meta",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "augmented",
+    "original": "augmented",
+    "compressed": "ar",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "virtual",
+    "original": "virtual",
+    "compressed": "vr",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "reality",
+    "original": "reality",
+    "compressed": "real",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "mixed",
+    "original": "mixed",
+    "compressed": "mr",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "internet",
+    "original": "internet",
+    "compressed": "inet",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "things",
+    "original": "things",
+    "compressed": "iot",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "sensor",
+    "original": "sensor",
+    "compressed": "snsr",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "actuator",
+    "original": "actuator",
+    "compressed": "actr",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "embedded",
+    "original": "embedded",
+    "compressed": "embd",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "firmware",
+    "original": "firmware",
+    "compressed": "fw",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "hardware",
+    "original": "hardware",
+    "compressed": "hw",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "software",
+    "original": "software",
+    "compressed": "sw",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "quantum",
+    "original": "quantum",
+    "compressed": "qntm",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "computing",
+    "original": "computing",
+    "compressed": "comp",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "qubit",
+    "original": "qubit",
+    "compressed": "qbit",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "superposition",
+    "original": "superposition",
+    "compressed": "spos",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "entanglement",
+    "original": "entanglement",
+    "compressed": "entg",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "cryptography",
+    "original": "cryptography",
+    "compressed": "crypt",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "encryption",
+    "original": "encryption",
+    "compressed": "enc",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "decryption",
+    "original": "decryption",
+    "compressed": "dec",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "hashing",
+    "original": "hashing",
+    "compressed": "hash",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "signature",
+    "original": "signature",
+    "compressed": "sig",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "public",
+    "original": "public",
+    "compressed": "pub",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "private",
+    "original": "private",
+    "compressed": "priv",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "key",
+    "original": "key",
+    "compressed": "k",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "symmetric",
+    "original": "symmetric",
+    "compressed": "sym",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "asymmetric",
+    "original": "asymmetric",
+    "compressed": "asym",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "cloud",
+    "original": "cloud",
+    "compressed": "cld",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "aws",
+    "original": "aws",
+    "compressed": "aws",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "azure",
+    "original": "azure",
+    "compressed": "az",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "gcp",
+    "original": "gcp",
+    "compressed": "gcp",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "alibaba",
+    "original": "alibaba",
+    "compressed": "ali",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "ibm",
+    "original": "ibm",
+    "compressed": "ibm",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "oracle",
+    "original": "oracle",
+    "compressed": "orcl",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "digitalocean",
+    "original": "digitalocean",
+    "compressed": "do",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "linode",
+    "original": "linode",
+    "compressed": "lin",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "vultr",
+    "original": "vultr",
+    "compressed": "vlt",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "heroku",
+    "original": "heroku",
+    "compressed": "hku",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "netlify",
+    "original": "netlify",
+    "compressed": "ntlf",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "vercel",
+    "original": "vercel",
+    "compressed": "vrcl",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "cloudflare",
+    "original": "cloudflare",
+    "compressed": "cf",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "fastly",
+    "original": "fastly",
+    "compressed": "fstly",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "akamai",
+    "original": "akamai",
+    "compressed": "akam",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "cdn",
+    "original": "cdn",
+    "compressed": "cdn",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "edge",
+    "original": "edge",
+    "compressed": "edge",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "lambda",
+    "original": "lambda",
+    "compressed": "λ",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "function",
+    "original": "function",
+    "compressed": "ƒ",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "api",
+    "original": "api",
+    "compressed": "api",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "sdk",
+    "original": "sdk",
+    "compressed": "sdk",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "cli",
+    "original": "cli",
+    "compressed": "cli",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "gui",
+    "original": "gui",
+    "compressed": "gui",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "ide",
+    "original": "ide",
+    "compressed": "ide",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "vscode",
+    "original": "vscode",
+    "compressed": "vsc",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "intellij",
+    "original": "intellij",
+    "compressed": "ij",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "eclipse",
+    "original": "eclipse",
+    "compressed": "eclp",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "sublime",
+    "original": "sublime",
+    "compressed": "subl",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "atom",
+    "original": "atom",
+    "compressed": "atom",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "vim",
+    "original": "vim",
+    "compressed": "vim",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "emacs",
+    "original": "emacs",
+    "compressed": "emcs",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "nano",
+    "original": "nano",
+    "compressed": "nano",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "notepad",
+    "original": "notepad",
+    "compressed": "npad",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "xcode",
+    "original": "xcode",
+    "compressed": "xcd",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "androidstudio",
+    "original": "androidstudio",
+    "compressed": "as",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "unity",
+    "original": "unity",
+    "compressed": "unity",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "unreal",
+    "original": "unreal",
+    "compressed": "ue",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "godot",
+    "original": "godot",
+    "compressed": "gdt",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "blender",
+    "original": "blender",
+    "compressed": "blndr",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "maya",
+    "original": "maya",
+    "compressed": "maya",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "photoshop",
+    "original": "photoshop",
+    "compressed": "ps",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "illustrator",
+    "original": "illustrator",
+    "compressed": "ai",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "figma",
+    "original": "figma",
+    "compressed": "fig",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "sketch",
+    "original": "sketch",
+    "compressed": "skch",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "adobe",
+    "original": "adobe",
+    "compressed": "adbe",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "creative",
+    "original": "creative",
+    "compressed": "crtv",
+    "priority": 20,
+    "category": "tech"
+  },
+  {
+    "id": "suite",
+    "original": "suite",
+    "compressed": "ste",
+    "priority": 20,
+    "category": "tech"
+  }
+]
