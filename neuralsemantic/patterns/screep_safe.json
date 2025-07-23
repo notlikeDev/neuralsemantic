@@ -1,0 +1,1402 @@
+[
+  {
+    "id": "ultra_compressed_SCRP_SME&ExpPltfrm",
+    "original": "SCREEP - Social Media Content Extraction & Export Platform",
+    "compressed": "SCRP-SME&ExpPltfrm",
+    "priority": 1000,
+    "category": "ultra_compressed"
+  },
+  {
+    "id": "ultra_compressed_ofln_post_init_collect",
+    "original": "operates completely offline after initial content collection",
+    "compressed": "ofln-post-init-collect",
+    "priority": 989,
+    "category": "ultra_compressed"
+  },
+  {
+    "id": "phases_P2:Auth&SessMgmt",
+    "original": "Phase 2: Authentication & Session Management",
+    "compressed": "P2:Auth&SessMgmt",
+    "priority": 969,
+    "category": "phases"
+  },
+  {
+    "id": "platforms_ultra_Trgts:profs/tags/locs/plsts",
+    "original": "Target Types: Profiles, Hashtags, Locations, Playlists",
+    "compressed": "Trgts:profs/tags/locs/plsts",
+    "priority": 886,
+    "category": "platforms_ultra"
+  },
+  {
+    "id": "features_compressed_integ_IL_4_IG_cnt",
+    "original": "Integrate Instaloader for Instagram content",
+    "compressed": "integ-IL-4-IG-cnt",
+    "priority": 941,
+    "category": "features_compressed"
+  },
+  {
+    "id": "metrics_ultra_startup<3s",
+    "original": "Application startup time < 3 seconds",
+    "compressed": "startup<3s",
+    "priority": 848,
+    "category": "metrics_ultra"
+  },
+  {
+    "id": "ultra_compressed_desktop_app_collect_proc",
+    "original": "desktop application for collecting and processing",
+    "compressed": "desktop_app_collect_proc",
+    "priority": 971,
+    "category": "ultra_compressed"
+  },
+  {
+    "id": "technical_components_setup_Py_venv_mgmt",
+    "original": "Setup Python virtual environment management",
+    "compressed": "setup-Py-venv-mgmt",
+    "priority": 955,
+    "category": "technical_components"
+  },
+  {
+    "id": "technical_components_Py_subproc(IL/yt_dlp/gal_dl)",
+    "original": "Python subprocesses (Instaloader, yt-dlp, gallery-dl)",
+    "compressed": "Py-subproc(IL/yt-dlp/gal-dl)",
+    "priority": 950,
+    "category": "technical_components"
+  },
+  {
+    "id": "metrics_ultra_concur_dl:5+",
+    "original": "Concurrent downloads: 5+ simultaneous",
+    "compressed": "concur-dl:5+",
+    "priority": 847,
+    "category": "metrics_ultra"
+  },
+  {
+    "id": "phases_P6:Perf&Opt",
+    "original": "Phase 6: Performance & Optimization",
+    "compressed": "P6:Perf&Opt",
+    "priority": 965,
+    "category": "phases"
+  },
+  {
+    "id": "technical_components_impl_log&err_hdl_sys",
+    "original": "Implement logging and error handling systems",
+    "compressed": "impl-log&err-hdl-sys",
+    "priority": 953,
+    "category": "technical_components"
+  },
+  {
+    "id": "features_compressed_opt_db_qry&idx",
+    "original": "Optimize database queries and indexing",
+    "compressed": "opt-db-qry&idx",
+    "priority": 922,
+    "category": "features_compressed"
+  },
+  {
+    "id": "ui_components_ultra_CollMgr_w/cfg",
+    "original": "Collection manager with configuration",
+    "compressed": "CollMgr-w/cfg",
+    "priority": 853,
+    "category": "ui_components_ultra"
+  },
+  {
+    "id": "metrics_ultra_mem<500MB_norm",
+    "original": "Memory usage < 500MB under normal load",
+    "compressed": "mem<500MB-norm",
+    "priority": 846,
+    "category": "metrics_ultra"
+  },
+  {
+    "id": "ultra_compressed_crt_hq_trn_dsets",
+    "original": "creating high-quality training datasets",
+    "compressed": "crt-hq-trn-dsets",
+    "priority": 993,
+    "category": "ultra_compressed"
+  },
+  {
+    "id": "features_compressed_impl_sec_cred_stor_OS_keyring",
+    "original": "Implement secure credential storage using OS keyring",
+    "compressed": "impl-sec-cred-stor-OS-keyring",
+    "priority": 947,
+    "category": "features_compressed"
+  },
+  {
+    "id": "features_compressed_bld_auth_flow_IG",
+    "original": "Build authentication flow for Instagram",
+    "compressed": "bld-auth-flow-IG",
+    "priority": 945,
+    "category": "features_compressed"
+  },
+  {
+    "id": "features_compressed_hdl_2FA_auth",
+    "original": "Handle 2FA authentication scenarios",
+    "compressed": "hdl-2FA-auth",
+    "priority": 944,
+    "category": "features_compressed"
+  },
+  {
+    "id": "ui_components_ultra_fixed_1200px+",
+    "original": "Fixed desktop layout (1200px+ width)",
+    "compressed": "fixed-1200px+",
+    "priority": 855,
+    "category": "ui_components_ultra"
+  },
+  {
+    "id": "ultra_compressed_prod_dsktp_app",
+    "original": "production-ready desktop application",
+    "compressed": "prod-dsktp-app",
+    "priority": 995,
+    "category": "ultra_compressed"
+  },
+  {
+    "id": "features_compressed_crt_srch&fltr_caps",
+    "original": "Create search and filtering capabilities",
+    "compressed": "crt-srch&fltr-caps",
+    "priority": 931,
+    "category": "features_compressed"
+  },
+  {
+    "id": "operations_ultra_no_cloud_post_dl",
+    "original": "No cloud communication after downloads",
+    "compressed": "no-cloud-post-dl",
+    "priority": 876,
+    "category": "operations_ultra"
+  },
+  {
+    "id": "ui_components_ultra_1_accent_color",
+    "original": "Single accent color for interactions",
+    "compressed": "1-accent-color",
+    "priority": 856,
+    "category": "ui_components_ultra"
+  },
+  {
+    "id": "ui_components_ultra_ProgMon_live",
+    "original": "Progress monitor with live updates",
+    "compressed": "ProgMon-live",
+    "priority": 852,
+    "category": "ui_components_ultra"
+  },
+  {
+    "id": "ultra_compressed_cmpl_ofln_proc_caps",
+    "original": "complete offline processing capabilities",
+    "compressed": "cmpl-ofln-proc-caps",
+    "priority": 991,
+    "category": "ultra_compressed"
+  },
+  {
+    "id": "ultra_compressed_Tauri(R+R)",
+    "original": "Built with Tauri (Rust + React)",
+    "compressed": "Tauri(R+R)",
+    "priority": 990,
+    "category": "ultra_compressed"
+  },
+  {
+    "id": "technical_components_SQLite/SQLx_typesafe",
+    "original": "SQLite with SQLx for type-safe operations",
+    "compressed": "SQLite/SQLx-typesafe",
+    "priority": 949,
+    "category": "technical_components"
+  },
+  {
+    "id": "features_compressed_cfg_ytdlp_4_YT_dl",
+    "original": "Configure yt-dlp for YouTube downloads",
+    "compressed": "cfg-ytdlp-4-YT-dl",
+    "priority": 940,
+    "category": "features_compressed"
+  },
+  {
+    "id": "sprint_ultra_bld_fund_app_svcs",
+    "original": "Build fundamental application services",
+    "compressed": "bld-fund-app-svcs",
+    "priority": 814,
+    "category": "sprint_ultra"
+  },
+  {
+    "id": "technical_components_impl_SQLite_db_w/schema_migr",
+    "original": "Implement SQLite database with schema migrations",
+    "compressed": "impl-SQLite-db-w/schema-migr",
+    "priority": 956,
+    "category": "technical_components"
+  },
+  {
+    "id": "features_compressed_impl_subproc_comm_proto",
+    "original": "Implement subprocess communication protocol",
+    "compressed": "impl-subproc-comm-proto",
+    "priority": 938,
+    "category": "features_compressed"
+  },
+  {
+    "id": "features_compressed_impl_cnt_dedup_sys",
+    "original": "Implement content deduplication system",
+    "compressed": "impl-cnt-dedup-sys",
+    "priority": 935,
+    "category": "features_compressed"
+  },
+  {
+    "id": "ui_components_ultra_Settings_cfg",
+    "original": "Settings panel for configuration",
+    "compressed": "Settings-cfg",
+    "priority": 849,
+    "category": "ui_components_ultra"
+  },
+  {
+    "id": "ultra_compressed_cfg_mgmt_sys",
+    "original": "configuration management system",
+    "compressed": "cfg_mgmt_sys",
+    "priority": 997,
+    "category": "ultra_compressed"
+  },
+  {
+    "id": "ultra_compressed_xtrct_sm_cnt",
+    "original": "extracting social media content",
+    "compressed": "xtrct-sm-cnt",
+    "priority": 994,
+    "category": "ultra_compressed"
+  },
+  {
+    "id": "ultra_compressed_priv&data_ctrl",
+    "original": "ensuring privacy and data control",
+    "compressed": "priv&data-ctrl",
+    "priority": 988,
+    "category": "ultra_compressed"
+  },
+  {
+    "id": "ultra_compressed_auth_sess_mgmt",
+    "original": "authentication session management",
+    "compressed": "auth_sess_mgmt",
+    "priority": 977,
+    "category": "ultra_compressed"
+  },
+  {
+    "id": "ultra_compressed_handles_auth_sess_mgmt",
+    "original": "handles authentication session management",
+    "compressed": "handles_auth_sess_mgmt",
+    "priority": 976,
+    "category": "ultra_compressed"
+  },
+  {
+    "id": "technical_components_cfg_React_frntnd_w/TS",
+    "original": "Configure React frontend with TypeScript",
+    "compressed": "cfg-React-frntnd-w/TS",
+    "priority": 957,
+    "category": "technical_components"
+  },
+  {
+    "id": "features_compressed_setup_galdl_4_multi_plat",
+    "original": "Setup gallery-dl for multi-platform support",
+    "compressed": "setup-galdl-4-multi-plat",
+    "priority": 939,
+    "category": "features_compressed"
+  },
+  {
+    "id": "features_compressed_crt_dl_q_mgmt",
+    "original": "Create download queue management",
+    "compressed": "crt-dl-q-mgmt",
+    "priority": 937,
+    "category": "features_compressed"
+  },
+  {
+    "id": "metrics_ultra_db_qry<100ms",
+    "original": "Database query response < 100ms",
+    "compressed": "db-qry<100ms",
+    "priority": 845,
+    "category": "metrics_ultra"
+  },
+  {
+    "id": "metrics_ultra_99%+uptime",
+    "original": "99%+ uptime during operations",
+    "compressed": "99%+uptime",
+    "priority": 843,
+    "category": "metrics_ultra"
+  },
+  {
+    "id": "metrics_ultra_grace_net_fail_hdl",
+    "original": "Graceful handling of network failures",
+    "compressed": "grace-net-fail-hdl",
+    "priority": 842,
+    "category": "metrics_ultra"
+  },
+  {
+    "id": "ultra_compressed_hq_trn_dsets",
+    "original": "high-quality training datasets",
+    "compressed": "hq-trn-dsets",
+    "priority": 985,
+    "category": "ultra_compressed"
+  },
+  {
+    "id": "phases_P3:CntCollectEng",
+    "original": "Phase 3: Content Collection Engine",
+    "compressed": "P3:CntCollectEng",
+    "priority": 968,
+    "category": "phases"
+  },
+  {
+    "id": "technical_components_crt_dark_UI_frmwrk",
+    "original": "Create basic dark theme UI framework",
+    "compressed": "crt-dark-UI-frmwrk",
+    "priority": 954,
+    "category": "technical_components"
+  },
+  {
+    "id": "features_compressed_impl_db_CRUD_ops",
+    "original": "Implement database CRUD operations",
+    "compressed": "impl-db-CRUD-ops",
+    "priority": 932,
+    "category": "features_compressed"
+  },
+  {
+    "id": "features_compressed_impl_concur_dl_sys",
+    "original": "Implement concurrent download system",
+    "compressed": "impl-concur-dl-sys",
+    "priority": 923,
+    "category": "features_compressed"
+  },
+  {
+    "id": "features_compressed_crt_mem_eff_file_proc",
+    "original": "Create memory-efficient file processing",
+    "compressed": "crt-mem-eff-file-proc",
+    "priority": 921,
+    "category": "features_compressed"
+  },
+  {
+    "id": "data_structures_trn_dset_cfgs",
+    "original": "Training dataset configurations",
+    "compressed": "trn-dset-cfgs",
+    "priority": 909,
+    "category": "data_structures"
+  },
+  {
+    "id": "operations_ultra_sec_cred_stor_OS_keyring",
+    "original": "Secure credential storage using OS keyring",
+    "compressed": "sec-cred-stor-OS-keyring",
+    "priority": 881,
+    "category": "operations_ultra"
+  },
+  {
+    "id": "ui_components_ultra_ExpWiz_guided",
+    "original": "Export wizard with guided steps",
+    "compressed": "ExpWiz-guided",
+    "priority": 850,
+    "category": "ui_components_ultra"
+  },
+  {
+    "id": "metrics_ultra_UI_lat<50ms",
+    "original": "UI interaction latency < 50ms",
+    "compressed": "UI-lat<50ms",
+    "priority": 844,
+    "category": "metrics_ultra"
+  },
+  {
+    "id": "sprint_ultra_impl_sec_auth",
+    "original": "Implement secure authentication",
+    "compressed": "impl-sec-auth",
+    "priority": 813,
+    "category": "sprint_ultra"
+  },
+  {
+    "id": "technical_components_setup_Tauri_struct_w/Rust_bknd",
+    "original": "Setup Tauri project structure with Rust backend",
+    "compressed": "setup-Tauri-struct-w/Rust-bknd",
+    "priority": 958,
+    "category": "technical_components"
+  },
+  {
+    "id": "features_compressed_impl_ChatML_exp",
+    "original": "Implement ChatML format exporter",
+    "compressed": "impl-ChatML-exp",
+    "priority": 929,
+    "category": "features_compressed"
+  },
+  {
+    "id": "platforms_ultra_IG:psts/strs/rls/igtv",
+    "original": "Instagram: Posts, Stories, Reels, IGTV",
+    "compressed": "IG:psts/strs/rls/igtv",
+    "priority": 889,
+    "category": "platforms_ultra"
+  },
+  {
+    "id": "operations_ultra_cnt_dedup_via_file_hash",
+    "original": "Content deduplication using file hashing",
+    "compressed": "cnt-dedup-via-file-hash",
+    "priority": 885,
+    "category": "operations_ultra"
+  },
+  {
+    "id": "operations_ultra_meta_preserv&enrich",
+    "original": "Metadata preservation and enrichment",
+    "compressed": "meta-preserv&enrich",
+    "priority": 884,
+    "category": "operations_ultra"
+  },
+  {
+    "id": "ui_components_ultra_black_bg(#000)",
+    "original": "Pure black background (#000000)",
+    "compressed": "black-bg(#000)",
+    "priority": 858,
+    "category": "ui_components_ultra"
+  },
+  {
+    "id": "ui_components_ultra_Dash_RT_status",
+    "original": "Dashboard with real-time status",
+    "compressed": "Dash-RT-status",
+    "priority": 854,
+    "category": "ui_components_ultra"
+  },
+  {
+    "id": "metrics_ultra_auto_recov_interrupt",
+    "original": "Automatic recovery from interruptions",
+    "compressed": "auto-recov-interrupt",
+    "priority": 841,
+    "category": "metrics_ultra"
+  },
+  {
+    "id": "sprint_ultra_bld_dset_exp_func",
+    "original": "Build dataset export functionality",
+    "compressed": "bld-dset-exp-func",
+    "priority": 809,
+    "category": "sprint_ultra"
+  },
+  {
+    "id": "features_compressed_crt_meta_xtrct_pipe",
+    "original": "Create metadata extraction pipeline",
+    "compressed": "crt-meta-xtrct-pipe",
+    "priority": 934,
+    "category": "features_compressed"
+  },
+  {
+    "id": "features_compressed_bld_auto_cleanup",
+    "original": "Build automatic cleanup routines",
+    "compressed": "bld-auto-cleanup",
+    "priority": 920,
+    "category": "features_compressed"
+  },
+  {
+    "id": "ui_components_ultra_DataBrws_srch/fltr",
+    "original": "Data browser with search/filtering",
+    "compressed": "DataBrws-srch/fltr",
+    "priority": 851,
+    "category": "ui_components_ultra"
+  },
+  {
+    "id": "sprint_ultra_estab_core_proj_infra",
+    "original": "Establish core project infrastructure",
+    "compressed": "estab-core-proj-infra",
+    "priority": 815,
+    "category": "sprint_ultra"
+  },
+  {
+    "id": "sprint_ultra_cmpl_UI",
+    "original": "Complete user interface",
+    "compressed": "cmpl-UI",
+    "priority": 808,
+    "category": "sprint_ultra"
+  },
+  {
+    "id": "features_compressed_crt_sess_persist_mech",
+    "original": "Create session persistence mechanism",
+    "compressed": "crt-sess-persist-mech",
+    "priority": 946,
+    "category": "features_compressed"
+  },
+  {
+    "id": "features_compressed_crt_batch_exp_func",
+    "original": "Create batch export functionality",
+    "compressed": "crt-batch-exp-func",
+    "priority": 925,
+    "category": "features_compressed"
+  },
+  {
+    "id": "features_compressed_opt_UI_render_perf",
+    "original": "Optimize UI rendering performance",
+    "compressed": "opt-UI-render-perf",
+    "priority": 918,
+    "category": "features_compressed"
+  },
+  {
+    "id": "platforms_ultra_YT:vids/shrts/plsts",
+    "original": "YouTube: Videos, Shorts, Playlists",
+    "compressed": "YT:vids/shrts/plsts",
+    "priority": 888,
+    "category": "platforms_ultra"
+  },
+  {
+    "id": "performance_ultra_eff_dir_structs",
+    "original": "Efficient directory structures",
+    "compressed": "eff-dir-structs",
+    "priority": 861,
+    "category": "performance_ultra"
+  },
+  {
+    "id": "section_titles_Sec_Impl",
+    "original": "Security Implementation",
+    "compressed": "Sec_Impl",
+    "priority": 834,
+    "category": "section_titles"
+  },
+  {
+    "id": "section_titles_QA",
+    "original": "Quality Assurance",
+    "compressed": "QA",
+    "priority": 823,
+    "category": "section_titles"
+  },
+  {
+    "id": "sprint_ultra_bld_cmpl_dl_sys",
+    "original": "Build complete download system",
+    "compressed": "bld-cmpl-dl-sys",
+    "priority": 811,
+    "category": "sprint_ultra"
+  },
+  {
+    "id": "ultra_compressed_sm_cnt",
+    "original": "social media content",
+    "compressed": "sm-cnt",
+    "priority": 986,
+    "category": "ultra_compressed"
+  },
+  {
+    "id": "ultra_compressed_insta_profile_scraper_impl",
+    "original": "Instagram profile scraper implementation",
+    "compressed": "insta_profile_scraper_impl",
+    "priority": 979,
+    "category": "ultra_compressed"
+  },
+  {
+    "id": "technical_components_React18+/TS",
+    "original": "React 18+ with TypeScript",
+    "compressed": "React18+/TS",
+    "priority": 952,
+    "category": "technical_components"
+  },
+  {
+    "id": "technical_components_Tauri(Rust)/Tokio_async",
+    "original": "Tauri (Rust) with Tokio async runtime",
+    "compressed": "Tauri(Rust)/Tokio-async",
+    "priority": 951,
+    "category": "technical_components"
+  },
+  {
+    "id": "technical_components_TailwindCSS_dark",
+    "original": "Tailwind CSS (dark theme only)",
+    "compressed": "TailwindCSS-dark",
+    "priority": 948,
+    "category": "technical_components"
+  },
+  {
+    "id": "features_compressed_bld_file_org_sys",
+    "original": "Build file organization system",
+    "compressed": "bld-file-org-sys",
+    "priority": 933,
+    "category": "features_compressed"
+  },
+  {
+    "id": "data_structures_auth_persist",
+    "original": "Authentication persistence",
+    "compressed": "auth-persist",
+    "priority": 906,
+    "category": "data_structures"
+  },
+  {
+    "id": "platforms_ultra_TT:vids/colls",
+    "original": "TikTok: Videos, Collections",
+    "compressed": "TT:vids/colls",
+    "priority": 887,
+    "category": "platforms_ultra"
+  },
+  {
+    "id": "operations_ultra_all_proc_local",
+    "original": "All processing remains local",
+    "compressed": "all-proc-local",
+    "priority": 877,
+    "category": "operations_ultra"
+  },
+  {
+    "id": "performance_ultra_async/await_Rust_bknd",
+    "original": "Async/await throughout Rust backend",
+    "compressed": "async/await-Rust-bknd",
+    "priority": 870,
+    "category": "performance_ultra"
+  },
+  {
+    "id": "performance_ultra_thread_pool_CPU_tasks",
+    "original": "Thread pool for CPU-intensive tasks",
+    "compressed": "thread-pool-CPU-tasks",
+    "priority": 869,
+    "category": "performance_ultra"
+  },
+  {
+    "id": "performance_ultra_concur_dl_w/limits",
+    "original": "Concurrent downloads with limits",
+    "compressed": "concur-dl-w/limits",
+    "priority": 868,
+    "category": "performance_ultra"
+  },
+  {
+    "id": "performance_ultra_auto_cleanup",
+    "original": "Automatic cleanup routines",
+    "compressed": "auto-cleanup",
+    "priority": 859,
+    "category": "performance_ultra"
+  },
+  {
+    "id": "metrics_ultra_data_integr_100%",
+    "original": "Data integrity validation 100%",
+    "compressed": "data-integr-100%",
+    "priority": 840,
+    "category": "metrics_ultra"
+  },
+  {
+    "id": "sprint_ultra_cmpl_Py_subproc_sys",
+    "original": "Complete Python subprocess system",
+    "compressed": "cmpl-Py-subproc-sys",
+    "priority": 812,
+    "category": "sprint_ultra"
+  },
+  {
+    "id": "ultra_compressed_config_mgmt",
+    "original": "configuration management",
+    "compressed": "config_mgmt",
+    "priority": 998,
+    "category": "ultra_compressed"
+  },
+  {
+    "id": "ultra_compressed_collect&proc",
+    "original": "collecting and processing",
+    "compressed": "collect&proc",
+    "priority": 984,
+    "category": "ultra_compressed"
+  },
+  {
+    "id": "phases_P4:DataMgmt",
+    "original": "Phase 4: Data Management",
+    "compressed": "P4:DataMgmt",
+    "priority": 967,
+    "category": "phases"
+  },
+  {
+    "id": "phases_P5:ExpSys",
+    "original": "Phase 5: Export System",
+    "compressed": "P5:ExpSys",
+    "priority": 966,
+    "category": "phases"
+  },
+  {
+    "id": "features_compressed_impl_sess_refresh_mechs",
+    "original": "Implement session refresh mechanisms",
+    "compressed": "impl-sess-refresh-mechs",
+    "priority": 943,
+    "category": "features_compressed"
+  },
+  {
+    "id": "features_compressed_crt_Alpaca_supp",
+    "original": "Create Alpaca format support",
+    "compressed": "crt-Alpaca-supp",
+    "priority": 928,
+    "category": "features_compressed"
+  },
+  {
+    "id": "features_compressed_impl_dset_fltr_logic",
+    "original": "Implement dataset filtering logic",
+    "compressed": "impl-dset-fltr-logic",
+    "priority": 926,
+    "category": "features_compressed"
+  },
+  {
+    "id": "performance_ultra_weak_ref_cache",
+    "original": "Weak references for caching",
+    "compressed": "weak-ref-cache",
+    "priority": 864,
+    "category": "performance_ultra"
+  },
+  {
+    "id": "performance_ultra_eff_meta_structs",
+    "original": "Efficient metadata structures",
+    "compressed": "eff-meta-structs",
+    "priority": 863,
+    "category": "performance_ultra"
+  },
+  {
+    "id": "metrics_ultra_0_data_loss",
+    "original": "Zero data loss guarantee",
+    "compressed": "0-data-loss",
+    "priority": 839,
+    "category": "metrics_ultra"
+  },
+  {
+    "id": "section_titles_DB_Ops",
+    "original": "Database Operations",
+    "compressed": "DB_Ops",
+    "priority": 829,
+    "category": "section_titles"
+  },
+  {
+    "id": "section_titles_UX",
+    "original": "User Experience",
+    "compressed": "UX",
+    "priority": 825,
+    "category": "section_titles"
+  },
+  {
+    "id": "section_titles_Test_Impl",
+    "original": "Testing Implementation",
+    "compressed": "Test_Impl",
+    "priority": 824,
+    "category": "section_titles"
+  },
+  {
+    "id": "sprint_ultra_prep_prod_release",
+    "original": "Prepare for production release",
+    "compressed": "prep-prod-release",
+    "priority": 806,
+    "category": "sprint_ultra"
+  },
+  {
+    "id": "ultra_compressed_ig_prof_scrpr",
+    "original": "instagram profile scraper",
+    "compressed": "ig_prof_scrpr",
+    "priority": 999,
+    "category": "ultra_compressed"
+  },
+  {
+    "id": "features_compressed_bld_prog_track_sys",
+    "original": "Build progress tracking system",
+    "compressed": "bld-prog-track-sys",
+    "priority": 936,
+    "category": "features_compressed"
+  },
+  {
+    "id": "features_compressed_bld_data_valid_mechs",
+    "original": "Build data validation mechanisms",
+    "compressed": "bld-data-valid-mechs",
+    "priority": 930,
+    "category": "features_compressed"
+  },
+  {
+    "id": "features_compressed_impl_cache_mechs",
+    "original": "Implement caching mechanisms",
+    "compressed": "impl-cache-mechs",
+    "priority": 919,
+    "category": "features_compressed"
+  },
+  {
+    "id": "data_structures_dl_task_mgmt",
+    "original": "Download task management",
+    "compressed": "dl-task-mgmt",
+    "priority": 911,
+    "category": "data_structures"
+  },
+  {
+    "id": "operations_ultra_sess_persist_x_restarts",
+    "original": "Session persistence across restarts",
+    "compressed": "sess-persist-x-restarts",
+    "priority": 880,
+    "category": "operations_ultra"
+  },
+  {
+    "id": "operations_ultra_auto_sens_data_clean",
+    "original": "Automatic sensitive data cleanup",
+    "compressed": "auto-sens-data-clean",
+    "priority": 875,
+    "category": "operations_ultra"
+  },
+  {
+    "id": "performance_ultra_cnt_dedup",
+    "original": "Content deduplication",
+    "compressed": "cnt-dedup",
+    "priority": 862,
+    "category": "performance_ultra"
+  },
+  {
+    "id": "section_titles_Py_Env",
+    "original": "Python Environment",
+    "compressed": "Py_Env",
+    "priority": 837,
+    "category": "section_titles"
+  },
+  {
+    "id": "sprint_ultra_impl_cmpl_data_stor",
+    "original": "Implement complete data storage",
+    "compressed": "impl-cmpl-data-stor",
+    "priority": 810,
+    "category": "sprint_ultra"
+  },
+  {
+    "id": "ultra_compressed_app4",
+    "original": "application for",
+    "compressed": "app4",
+    "priority": 981,
+    "category": "ultra_compressed"
+  },
+  {
+    "id": "phases_P1:Found",
+    "original": "Phase 1: Foundation",
+    "compressed": "P1:Found",
+    "priority": 970,
+    "category": "phases"
+  },
+  {
+    "id": "features_compressed_bld_cust_tmpl_sys",
+    "original": "Build custom template system",
+    "compressed": "bld-cust-tmpl-sys",
+    "priority": 927,
+    "category": "features_compressed"
+  },
+  {
+    "id": "data_structures_dset_cnt_map",
+    "original": "Dataset-content mapping",
+    "compressed": "dset-cnt-map",
+    "priority": 908,
+    "category": "data_structures"
+  },
+  {
+    "id": "ultra_compressed_dsktp_app",
+    "original": "desktop application",
+    "compressed": "dsktp-app",
+    "priority": 987,
+    "category": "ultra_compressed"
+  },
+  {
+    "id": "ultra_compressed_cnt\u2192crt",
+    "original": "content to create",
+    "compressed": "cnt\u2192crt",
+    "priority": 982,
+    "category": "ultra_compressed"
+  },
+  {
+    "id": "ultra_compressed_hq_training",
+    "original": "high-quality training",
+    "compressed": "hq_training",
+    "priority": 974,
+    "category": "ultra_compressed"
+  },
+  {
+    "id": "features_compressed_crt_multi_acc_supp",
+    "original": "Create multi-account support",
+    "compressed": "crt-multi-acc-supp",
+    "priority": 942,
+    "category": "features_compressed"
+  },
+  {
+    "id": "features_compressed_add_exp_prog_track",
+    "original": "Add export progress tracking",
+    "compressed": "add-exp-prog-track",
+    "priority": 924,
+    "category": "features_compressed"
+  },
+  {
+    "id": "operations_ultra_UA_rotate",
+    "original": "User agent rotation",
+    "compressed": "UA-rotate",
+    "priority": 872,
+    "category": "operations_ultra"
+  },
+  {
+    "id": "performance_ultra_prog_report_via_chnls",
+    "original": "Progress reporting via channels",
+    "compressed": "prog-report-via-chnls",
+    "priority": 867,
+    "category": "performance_ultra"
+  },
+  {
+    "id": "performance_ultra_lazy_load_w/paging",
+    "original": "Lazy loading with pagination",
+    "compressed": "lazy-load-w/paging",
+    "priority": 865,
+    "category": "performance_ultra"
+  },
+  {
+    "id": "sprint_ultra_CurrSprint:Found_Setup",
+    "original": "Current Sprint: Foundation Setup",
+    "compressed": "CurrSprint:Found-Setup",
+    "priority": 816,
+    "category": "sprint_ultra"
+  },
+  {
+    "id": "common_ultra_auth",
+    "original": "authentication",
+    "compressed": "auth",
+    "priority": 772,
+    "category": "common_ultra"
+  },
+  {
+    "id": "data_structures_sess_mgmt",
+    "original": "session_management",
+    "compressed": "sess_mgmt",
+    "priority": 912,
+    "category": "data_structures"
+  },
+  {
+    "id": "data_structures_indiv_media_meta",
+    "original": "Individual media metadata",
+    "compressed": "indiv-media-meta",
+    "priority": 910,
+    "category": "data_structures"
+  },
+  {
+    "id": "performance_ultra_stream_file_proc",
+    "original": "Streaming file processing",
+    "compressed": "stream-file-proc",
+    "priority": 866,
+    "category": "performance_ultra"
+  },
+  {
+    "id": "section_titles_Sess_Mgmt",
+    "original": "Session Management",
+    "compressed": "Sess_Mgmt",
+    "priority": 833,
+    "category": "section_titles"
+  },
+  {
+    "id": "section_titles_Exp_Mgmt",
+    "original": "Export Management",
+    "compressed": "Exp_Mgmt",
+    "priority": 827,
+    "category": "section_titles"
+  },
+  {
+    "id": "sprint_ultra_comp_testing",
+    "original": "Comprehensive testing",
+    "compressed": "comp-testing",
+    "priority": 807,
+    "category": "sprint_ultra"
+  },
+  {
+    "id": "common_ultra_%",
+    "original": "percentage",
+    "compressed": "%",
+    "priority": 624,
+    "category": "common_ultra"
+  },
+  {
+    "id": "common_ultra_ms",
+    "original": "millisecond",
+    "compressed": "ms",
+    "priority": 610,
+    "category": "common_ultra"
+  },
+  {
+    "id": "common_ultra_\u03bcs",
+    "original": "microsecond",
+    "compressed": "\u03bcs",
+    "priority": 609,
+    "category": "common_ultra"
+  },
+  {
+    "id": "common_ultra_\u2234",
+    "original": "therefore",
+    "compressed": "\u2234",
+    "priority": 777,
+    "category": "common_ultra"
+  },
+  {
+    "id": "common_ultra_authz",
+    "original": "authorization",
+    "compressed": "authz",
+    "priority": 771,
+    "category": "common_ultra"
+  },
+  {
+    "id": "common_ultra_app",
+    "original": "application",
+    "compressed": "app",
+    "priority": 770,
+    "category": "common_ultra"
+  },
+  {
+    "id": "common_ultra_dev",
+    "original": "development",
+    "compressed": "dev",
+    "priority": 765,
+    "category": "common_ultra"
+  },
+  {
+    "id": "common_ultra_env",
+    "original": "environment",
+    "compressed": "env",
+    "priority": 763,
+    "category": "common_ultra"
+  },
+  {
+    "id": "common_ultra_caps",
+    "original": "capabilities",
+    "compressed": "caps",
+    "priority": 753,
+    "category": "common_ultra"
+  },
+  {
+    "id": "common_ultra_id",
+    "original": "identifier",
+    "compressed": "id",
+    "priority": 665,
+    "category": "common_ultra"
+  },
+  {
+    "id": "common_ultra_ids",
+    "original": "identifiers",
+    "compressed": "ids",
+    "priority": 664,
+    "category": "common_ultra"
+  },
+  {
+    "id": "common_ultra_ns",
+    "original": "nanosecond",
+    "compressed": "ns",
+    "priority": 608,
+    "category": "common_ultra"
+  },
+  {
+    "id": "platforms_ultra_IG",
+    "original": "Instagram",
+    "compressed": "IG",
+    "priority": 905,
+    "category": "platforms_ultra"
+  },
+  {
+    "id": "operations_ultra_engage_metrics_track",
+    "original": "Engagement metrics tracking",
+    "compressed": "engage-metrics-track",
+    "priority": 883,
+    "category": "operations_ultra"
+  },
+  {
+    "id": "operations_ultra_multi_acc_supp",
+    "original": "Multi-account support",
+    "compressed": "multi-acc-supp",
+    "priority": 879,
+    "category": "operations_ultra"
+  },
+  {
+    "id": "operations_ultra_SSL/TLS_verif",
+    "original": "SSL/TLS verification",
+    "compressed": "SSL/TLS-verif",
+    "priority": 874,
+    "category": "operations_ultra"
+  },
+  {
+    "id": "performance_ultra_meta_compress",
+    "original": "Metadata compression",
+    "compressed": "meta-compress",
+    "priority": 860,
+    "category": "performance_ultra"
+  },
+  {
+    "id": "section_titles_Prog_Track",
+    "original": "Progress Tracking",
+    "compressed": "Prog_Track",
+    "priority": 831,
+    "category": "section_titles"
+  },
+  {
+    "id": "common_ultra_op",
+    "original": "operation",
+    "compressed": "op",
+    "priority": 760,
+    "category": "common_ultra"
+  },
+  {
+    "id": "common_ultra_ops",
+    "original": "operations",
+    "compressed": "ops",
+    "priority": 759,
+    "category": "common_ultra"
+  },
+  {
+    "id": "common_ultra_cap",
+    "original": "capability",
+    "compressed": "cap",
+    "priority": 754,
+    "category": "common_ultra"
+  },
+  {
+    "id": "common_ultra_verif",
+    "original": "verification",
+    "compressed": "verif",
+    "priority": 733,
+    "category": "common_ultra"
+  },
+  {
+    "id": "common_ultra_sync",
+    "original": "synchronous",
+    "compressed": "sync",
+    "priority": 705,
+    "category": "common_ultra"
+  },
+  {
+    "id": "common_ultra_async",
+    "original": "asynchronous",
+    "compressed": "async",
+    "priority": 704,
+    "category": "common_ultra"
+  },
+  {
+    "id": "common_ultra_seq",
+    "original": "sequential",
+    "compressed": "seq",
+    "priority": 701,
+    "category": "common_ultra"
+  },
+  {
+    "id": "common_ultra_dirs",
+    "original": "directories",
+    "compressed": "dirs",
+    "priority": 690,
+    "category": "common_ultra"
+  },
+  {
+    "id": "common_ultra_ts",
+    "original": "timestamp",
+    "compressed": "ts",
+    "priority": 618,
+    "category": "common_ultra"
+  },
+  {
+    "id": "ultra_compressed_dsets4",
+    "original": "datasets for",
+    "compressed": "dsets4",
+    "priority": 980,
+    "category": "ultra_compressed"
+  },
+  {
+    "id": "ultra_compressed_complete_offline_proc",
+    "original": "complete offline processing",
+    "compressed": "complete_offline_proc",
+    "priority": 975,
+    "category": "ultra_compressed"
+  },
+  {
+    "id": "data_structures_exp_dsets",
+    "original": "export_datasets",
+    "compressed": "exp_dsets",
+    "priority": 915,
+    "category": "data_structures"
+  },
+  {
+    "id": "operations_ultra_media_qual_select",
+    "original": "Media quality selection",
+    "compressed": "media-qual-select",
+    "priority": 882,
+    "category": "operations_ultra"
+  },
+  {
+    "id": "operations_ultra_rate_limit_avoid_blocks",
+    "original": "Rate limiting to avoid blocks",
+    "compressed": "rate-limit-avoid-blocks",
+    "priority": 873,
+    "category": "operations_ultra"
+  },
+  {
+    "id": "section_titles_DL_Engine",
+    "original": "Download Engine",
+    "compressed": "DL_Engine",
+    "priority": 832,
+    "category": "section_titles"
+  },
+  {
+    "id": "section_titles_Stor_Sys",
+    "original": "Storage System",
+    "compressed": "Stor_Sys",
+    "priority": 830,
+    "category": "section_titles"
+  },
+  {
+    "id": "section_titles_Exp_Fmts",
+    "original": "Export Formats",
+    "compressed": "Exp_Fmts",
+    "priority": 828,
+    "category": "section_titles"
+  },
+  {
+    "id": "sprint_ultra_SprintDur",
+    "original": "Sprint Duration",
+    "compressed": "SprintDur",
+    "priority": 818,
+    "category": "sprint_ultra"
+  },
+  {
+    "id": "common_ultra_mgmt",
+    "original": "management",
+    "compressed": "mgmt",
+    "priority": 774,
+    "category": "common_ultra"
+  },
+  {
+    "id": "common_ultra_db",
+    "original": "database",
+    "compressed": "db",
+    "priority": 769,
+    "category": "common_ultra"
+  },
+  {
+    "id": "common_ultra_prod",
+    "original": "production",
+    "compressed": "prod",
+    "priority": 764,
+    "category": "common_ultra"
+  },
+  {
+    "id": "common_ultra_init",
+    "original": "initialize",
+    "compressed": "init",
+    "priority": 736,
+    "category": "common_ultra"
+  },
+  {
+    "id": "common_ultra_cb",
+    "original": "callback",
+    "compressed": "cb",
+    "priority": 709,
+    "category": "common_ultra"
+  },
+  {
+    "id": "common_ultra_cbs",
+    "original": "callbacks",
+    "compressed": "cbs",
+    "priority": 708,
+    "category": "common_ultra"
+  },
+  {
+    "id": "common_ultra_||",
+    "original": "parallel",
+    "compressed": "||",
+    "priority": 702,
+    "category": "common_ultra"
+  },
+  {
+    "id": "common_ultra_dir",
+    "original": "directory",
+    "compressed": "dir",
+    "priority": 691,
+    "category": "common_ultra"
+  },
+  {
+    "id": "common_ultra_pref",
+    "original": "preference",
+    "compressed": "pref",
+    "priority": 679,
+    "category": "common_ultra"
+  },
+  {
+    "id": "common_ultra_prefs",
+    "original": "preferences",
+    "compressed": "prefs",
+    "priority": 678,
+    "category": "common_ultra"
+  },
+  {
+    "id": "common_ultra_dup",
+    "original": "duplicate",
+    "compressed": "dup",
+    "priority": 662,
+    "category": "common_ultra"
+  },
+  {
+    "id": "common_ultra_dups",
+    "original": "duplicates",
+    "compressed": "dups",
+    "priority": 661,
+    "category": "common_ultra"
+  },
+  {
+    "id": "common_ultra_dl",
+    "original": "download",
+    "compressed": "dl",
+    "priority": 653,
+    "category": "common_ultra"
+  },
+  {
+    "id": "common_ultra_diff",
+    "original": "difference",
+    "compressed": "diff",
+    "priority": 625,
+    "category": "common_ultra"
+  },
+  {
+    "id": "common_ultra_dt",
+    "original": "datetime",
+    "compressed": "dt",
+    "priority": 617,
+    "category": "common_ultra"
+  },
+  {
+    "id": "platforms_ultra_locs",
+    "original": "Locations",
+    "compressed": "locs",
+    "priority": 890,
+    "category": "platforms_ultra"
+  },
+  {
+    "id": "ui_components_ultra_white_txt(#FFF)",
+    "original": "White text (#FFFFFF)",
+    "compressed": "white-txt(#FFF)",
+    "priority": 857,
+    "category": "ui_components_ultra"
+  },
+  {
+    "id": "section_titles_Frontend_Found",
+    "original": "Frontend Foundation",
+    "compressed": "Frontend_Found",
+    "priority": 835,
+    "category": "section_titles"
+  },
+  {
+    "id": "section_titles_UI_Comps",
+    "original": "UI Components",
+    "compressed": "UI_Comps",
+    "priority": 826,
+    "category": "section_titles"
+  },
+  {
+    "id": "section_titles_Code_Stds",
+    "original": "Code Standards",
+    "compressed": "Code_Stds",
+    "priority": 821,
+    "category": "section_titles"
+  },
+  {
+    "id": "section_titles_Feat_Complete",
+    "original": "Feature Completion",
+    "compressed": "Feat_Complete",
+    "priority": 820,
+    "category": "section_titles"
+  },
+  {
+    "id": "common_ultra_comp",
+    "original": "component",
+    "compressed": "comp",
+    "priority": 767,
+    "category": "common_ultra"
+  },
+  {
+    "id": "common_ultra_comps",
+    "original": "components",
+    "compressed": "comps",
+    "priority": 766,
+    "category": "common_ultra"
+  },
+  {
+    "id": "common_ultra_mech",
+    "original": "mechanism",
+    "compressed": "mech",
+    "priority": 756,
+    "category": "common_ultra"
+  },
+  {
+    "id": "common_ultra_mechs",
+    "original": "mechanisms",
+    "compressed": "mechs",
+    "priority": 755,
+    "category": "common_ultra"
+  },
+  {
+    "id": "common_ultra_prot",
+    "original": "protected",
+    "compressed": "prot",
+    "priority": 727,
+    "category": "common_ultra"
+  },
+  {
+    "id": "common_ultra_arg",
+    "original": "argument",
+    "compressed": "arg",
+    "priority": 685,
+    "category": "common_ultra"
+  }
+]

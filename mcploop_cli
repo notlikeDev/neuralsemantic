@@ -1,0 +1,6 @@
+#!/usr/bin/env python3
+"""MCPLoop CLI executable"""
+from mcploop.src.cli_new import cli
+
+if __name__ == '__main__':
+    cli()

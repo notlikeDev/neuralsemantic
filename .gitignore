@@ -29,3 +29,28 @@ CONTEXT_*.md
 # OS
 .DS_Store
 Thumbs.db
+
+# Node.js
+node_modules/
+dist/
+*.tsbuildinfo
+.npm
+.yarn
+package-lock.json
+yarn.lock
+
+# Build outputs
+build/
+output/
+*.min.js
+*.min.css
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Testing
+coverage/
+.nyc_output/
+*.lcov

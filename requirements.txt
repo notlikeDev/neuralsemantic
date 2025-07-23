@@ -1,5 +1,12 @@
-# MCPLoop Requirements
+# Neural Semantic & MCPLoop Requirements
 # Python 3.8+
 
-# No external dependencies required!
-# Uses only Python standard library
+# Core dependencies
+click>=8.0.0
+colorama>=0.4.0
+pydantic>=2.0.0
+typing-extensions>=4.0.0
+
+# Development dependencies (optional)
+# pip install -e ".[dev]"
+# See pyproject.toml for full dev dependencies
