@@ -1,0 +1,38 @@
+Metadata-Version: 2.4
+Name: neuralsemantic
+Version: 1.0.0
+Summary: The first compiler for neural communication
+Author-email: Brenner Cruvinel <brenner@notlikeus.tech>
+License: MIT
+Project-URL: Homepage, https://github.com/NeuralSemantic/neuralsemantic
+Project-URL: Documentation, https://neuralsemantic.readthedocs.io/
+Project-URL: Repository, https://github.com/NeuralSemantic/neuralsemantic
+Project-URL: Issues, https://github.com/NeuralSemantic/neuralsemantic/issues
+Keywords: llm,compression,semantic,neural,ai
+Classifier: Development Status :: 4 - Beta
+Classifier: Intended Audience :: Developers
+Classifier: License :: OSI Approved :: MIT License
+Classifier: Programming Language :: Python :: 3
+Classifier: Topic :: Scientific/Engineering :: Artificial Intelligence
+Requires-Python: >=3.8
+Description-Content-Type: text/markdown
+Requires-Dist: click>=8.1.0
+Requires-Dist: rich>=13.0.0
+Requires-Dist: pydantic>=2.0.0
+Requires-Dist: chromadb>=0.4.0
+Requires-Dist: sentence-transformers>=2.2.0
+Requires-Dist: numpy>=1.21.0
+Requires-Dist: scikit-learn>=1.1.0
+Provides-Extra: dev
+Requires-Dist: pytest>=7.0.0; extra == "dev"
+Requires-Dist: pytest-benchmark>=4.0.0; extra == "dev"
+Requires-Dist: black>=22.0.0; extra == "dev"
+Requires-Dist: flake8>=5.0.0; extra == "dev"
+Requires-Dist: mypy>=1.0.0; extra == "dev"
+Provides-Extra: gpu
+Requires-Dist: torch>=1.12.0; extra == "gpu"
+Requires-Dist: faiss-gpu>=1.7.0; extra == "gpu"
+Provides-Extra: api
+Requires-Dist: fastapi>=0.95.0; extra == "api"
+Requires-Dist: uvicorn>=0.20.0; extra == "api"
+Requires-Dist: websockets>=11.0.0; extra == "api"

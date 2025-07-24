@@ -1,0 +1,3 @@
+[console_scripts]
+neuralsemantic = neuralsemantic.cli.main:cli
+nsc = neuralsemantic.cli.main:cli
