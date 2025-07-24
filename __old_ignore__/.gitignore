@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Logs
+logs/
+*.log
+*.jsonl
+
+# Cache
+cache/
+*.cache
+
+# Context files
+context/
+LATEST_CONTEXT.md
+CONTEXT_*.md
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node.js
+node_modules/
+dist/
+*.tsbuildinfo
+.npm
+.yarn
+package-lock.json
+yarn.lock
+
+# Build outputs
+build/
+output/
+*.min.js
+*.min.css
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Testing
+coverage/
+.nyc_output/
+*.lcov

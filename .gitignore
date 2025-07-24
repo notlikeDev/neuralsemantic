@@ -1,23 +1,59 @@
+# Dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
 # Python
 __pycache__/
 *.py[cod]
 *$py.class
 *.so
 .Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
 
-# Logs
-logs/
-*.log
-*.jsonl
+# TypeScript
+*.tsbuildinfo
+dist/
+coverage/
 
-# Cache
-cache/
-*.cache
-
-# Context files
-context/
-LATEST_CONTEXT.md
-CONTEXT_*.md
+# Testing
+.coverage
+.pytest_cache/
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
 
 # IDE
 .vscode/
@@ -28,29 +64,82 @@ CONTEXT_*.md
 
 # OS
 .DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
 Thumbs.db
 
-# Node.js
-node_modules/
-dist/
-*.tsbuildinfo
-.npm
-.yarn
-package-lock.json
-yarn.lock
+# Logs
+logs/
+*.log
+
+# Runtime data
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Vector store data
+vector_store/
+chroma_data/
+
+# Configuration files with secrets
+.env.local
+.env.production
+config/production.json
+config/secrets.json
+
+# Temporary files
+tmp/
+temp/
+.tmp/
 
 # Build outputs
-build/
-output/
-*.min.js
-*.min.css
+*.tar.gz
+*.zip
 
-# Environment
-.env
-.env.local
-.env.*.local
+# Documentation build
+docs/_build/
+docs/site/
 
-# Testing
-coverage/
-.nyc_output/
-*.lcov
+# Jupyter
+.ipynb_checkpoints
+
+# PyCharm
+.idea/
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# Pyre type checker
+.pyre/
+
+# pytype static type analyzer
+.pytype/
+
+# Cython debug symbols
+cython_debug/
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Neural Semantic Compiler specific
+neuralsemantic.log
+pattern_cache/
+session_data/
+analytics_data/
+
+# MCPLOOP specific
+mcploop_sessions/
+compression_logs/
